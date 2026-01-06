@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Шапка сайта */
+.navbar {
+    position: absolute;
+    top: 20px;
+    left: 5%;
+    right: 5%;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.9);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    border-radius: 50px;
+    z-index: 100;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+/* Контейнер слайдера */
+.slider-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.slide.active {
+    opacity: 2;
+}
+
+.overlay h1 {
+    color: white;
+    font-size: 3.5rem;
+    font-weight: 300;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+/* Кнопки переключения */
+button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 20px;
+    z-index: 10;
+    transition: 0.3s;
+}
+
+button:hover {
+    color: #ccc;
+}
+
+.logo img {
+    height: 50px;
+    border-radius: 50%;
+}
+.prev-btn { left: 20px; }
+.next-btn { right: 20px; }
+
+/*  */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Отступ между иконками и кнопкой */
+}
+
+.socials {
+    display: flex;
+    gap: 15px;
+}
+
+.socials img {
+    width: 25px;  /* Размер иконок инстаграм и тикток */
+    height: 25px;
+    transition: 0.3s;
+}
+
+.socials img:hover {
+    transform: scale(1.1);
+}
+/*  */
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Сетка: 4 колонки */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 4 фото в ряд */
+    gap: 20px;
+}
+
+/* Карточка товара */
+.product-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    position: relative;
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #666;
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+}
+
+.product-info h3 {
+    font-size: 14px;
+    margin: 10px 0 5px;
+}
+
+.product-info .price {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Адаптивность для телефонов */
+@media (max-width: 1024px) {
+    .product-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+    .product-grid { grid-template-columns: repeat(2, 1fr); }
+}

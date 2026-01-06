@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+.hero {
+    height: 80vh;
+    background-color: #ffffff; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10%;
+    position: relative;
+    overflow: hidden;
+}
+/*  */
+
+
+.header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;          
+    padding: 15px 50px;
+    background-color: #fdf5e6;   
+
+}
+.logo img {
+    height: 50px;
+    border-radius: 50%;
+}
+.nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: #ff6600; 
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px; 
+}
+
+.socials {
+    display: flex;
+    gap: 15px;
+}
+
+.socials img {
+    width: 25px;  
+    height: 25px;
+    transition: 0.3s;
+}
+
+.socials img:hover {
+    transform: scale(1.1);
+}
+
+.btn-download {
+    background-color: #ff6600; 
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;     
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-download:hover {
+    background-color: #e65c00;
+}
+/*  */
+
+.hero-content h1 {
+    font-size: 4rem;
+    line-height: 1;
+    margin: 20px 0;
+    font-weight: 300;
+}
+
+.btn-dark {
+    background: #000;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.hero-image img {
+    height: 500px;
+    object-fit: contain;
+}
+
+.vertical-text {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: rotate(90deg);
+    font-size: 3rem;
+    color: rgba(255, 255, 255, 0.3);
+    pointer-events: none;
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: white;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.promo-grid {
+    display: flex;
+    grid-template-columns: repeat(3, 1分);
+    background: #fff;
+    
+    gap: 40px;
+}
+
+.promo-item {
+    padding: 40px;
+    text-align: center;
+    border-right: 1px solid #eee;
+}
+
+.promo-item img {
+    max-width: 100%;
+    margin-top: 20px;
+}
+
+
+.products {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.tabs {
+    margin-bottom: 30px;
+}
+
+.tab-link {
+    background: none;
+    border: none;
+    margin: 0 15px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #ccc;
+}
+
+.tab-link.active {
+    color: #000;
+    border-bottom: 2px solid #000;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    position: relative;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.badge-sale {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ff5e5e;
+    color: #fff;
+    padding: 2px 8px;
+    font-size: 0.7rem;
+}
+/**/
+.section-title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 40px;
+    font-size: 24px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background: #fff;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.image-holder {
+    background-color: #ffffff;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.image-holder img {
+    max-width: 80%;
+    max-height: 80%;
+    object-fit: contain;
+}
+
+.product-info h3 {
+    font-size: 14px;
+    text-transform: uppercase;
+    margin: 10px 0 5px;
+    color: #555;
+    letter-spacing: 1px;
+}
+
+.product-info .price {
+    font-weight: bold;
+    font-size: 16px;
+    color: #000;
+}
+@media (max-width: 1024px) {
+    .product-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+    .product-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+    .product-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,144 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    color: #333;
+    background-color: #fff;
+}
+
+ 
+  .header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;          
+    padding: 15px 50px;
+    background-color: #fdf5e6;    
+}
+
+
+.logo img {
+    height: 50px;
+    border-radius: 50%;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: #ff6600; 
+}
+
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px; 
+}
+
+.socials {
+    display: flex;
+    gap: 15px;
+}
+
+.socials img {
+    width: 25px;  
+    height: 25px;
+    transition: 0.3s;
+}
+
+.socials img:hover {
+    transform: scale(1.1);
+}
+
+.btn-download {
+    background-color: #ff6600; 
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;      
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-download:hover {
+    background-color: #e65c00;
+}
+ /*  */
+
+/*  */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #ffffff;
+    padding: 60px 10%;
+    height: 400px;
+    gap: 310px;
+}
+
+
+.hero-content h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.container {
+    padding: 40px 50px;
+}
+
+.filter-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    font-size: 11px;
+    color: #888;
+}
+
+.categories span {
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); 
+    gap: 20px;
+}
+
+.product-card {
+    text-align: center;
+    font-size: 11px;
+}
+
+.product-card img {
+    width: 100%;
+    background-color: #f9f9f9;
+    margin-bottom: 10px;
+}
+
+.product-title {
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.product-price {
+    color: #999;
+}
+.nav-links a {
+   
+    
+    gap: 30px;
+  text-decoration: none;
+    
+}
